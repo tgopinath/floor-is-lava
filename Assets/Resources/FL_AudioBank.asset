@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb6362193712649dc80edb127daebc2b, type: 3}
+  m_Name: FL_AudioBank
+  m_EditorClassIdentifier: FloorIsLava::FloorIsLava.Audio.AudioBank
+  PunchSwing: {fileID: 8300000, guid: ed05c41d13fe041c79f3722779f194f2, type: 3}
+  Hits:
+  - {fileID: 8300000, guid: a5e2fe72ff90b41a4962e5bd60abecd3, type: 3}
+  - {fileID: 8300000, guid: 51b7e7abe7ed7407a81477b572d5c15e, type: 3}
+  - {fileID: 8300000, guid: ce4ca41c89f9e40c3bed92041beebfe1, type: 3}
+  Whoosh: {fileID: 8300000, guid: 6082110e01f244e19814a1579d35de17, type: 3}
+  Jump: {fileID: 8300000, guid: 546faddab377e438896ee9e2028342e0, type: 3}
+  Land: {fileID: 8300000, guid: d805d6425a7534f899eed46b380de461, type: 3}
+  KnockedOut: {fileID: 8300000, guid: be80f6423bf144ecf9cd7dace1b6b853, type: 3}
+  Eruption: {fileID: 8300000, guid: 602f34a315b8643de8f3883a3b8c8cea, type: 3}
+  FireballLaunch: {fileID: 8300000, guid: c5d5e58c8c075423d85c6a10504caba5, type: 3}
+  FireballImpact: {fileID: 8300000, guid: 5c4c7d4f510c04685b6b2233a46ec3b3, type: 3}
+  RockCrash: {fileID: 8300000, guid: 93ea27bfdb0904f7dab4d79335284d32, type: 3}
+  Sizzle: {fileID: 8300000, guid: 022698c5d20594dcd8068ba28f7cffd1, type: 3}
+  LavaRise: {fileID: 8300000, guid: 9fd6affdeb15e4a1d84224e99a278afa, type: 3}
+  Warning: {fileID: 8300000, guid: a6953685a86f94eb19c8c9cf82ba0b83, type: 3}
+  LavaBubbling: {fileID: 8300000, guid: e531452fd219741d98671d78a563744c, type: 3}
+  Count: {fileID: 8300000, guid: f850f4ced33474f1d8d08964378c1dba, type: 3}
+  Go: {fileID: 8300000, guid: b687870e989ba4d04a8496801d7cd5ab, type: 3}
+  Victory: {fileID: 8300000, guid: 84934523d4c70417fb66142ea94e74d7, type: 3}
+  Defeat: {fileID: 8300000, guid: 324cc0938b7794845aae4d0610cd7b66, type: 3}
+  Click: {fileID: 8300000, guid: 328e23a08d56a44d38f2f993a7402243, type: 3}
+  MenuMusic: {fileID: 8300000, guid: b16f47e5907234e78b892a32c337f6a8, type: 3}
+  BattleMusic: {fileID: 8300000, guid: 72de293d6e5d14ff4864b4f345e5bc7d, type: 3}
+  MusicVolume: 0.45
